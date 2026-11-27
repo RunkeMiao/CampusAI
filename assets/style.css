@@ -1,0 +1,157 @@
+
+/* ==========================
+   知校AI · Campus Intelligence
+   产品视觉设计规范
+   ========================== */
+
+:root {
+    --campus-navy: #1E3A5F;
+    --campus-blue: #3B82F6;
+    --campus-muted: #6B7280;
+    --campus-light: #F5F7FA;
+    --campus-border: #D1D5DB;
+}
+
+/* 产品品牌标识 */
+
+.campus-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0 18px;
+}
+
+.campus-brand-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: var(--campus-navy);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.campus-brand-name {
+    color: var(--campus-navy);
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.campus-brand-en {
+    color: var(--campus-muted);
+    font-size: 10px;
+    letter-spacing: 0.5px;
+}
+
+/* 主页面产品标识 */
+
+.campus-topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0 0 16px;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.campus-topline-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--campus-navy);
+}
+
+.campus-mode {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #F0F5FC;
+    color: var(--campus-navy);
+    border: 1px solid #E2E8F0;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.campus-dot {
+    width: 7px;
+    height: 7px;
+    background: var(--campus-blue);
+    border-radius: 50%;
+}
+
+/* 首页欢迎区域 */
+
+.campus-hero {
+    text-align: center;
+    padding: 48px 12px 30px;
+}
+
+.campus-hero-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 20px;
+    background: #EDF3FC;
+    color: var(--campus-blue);
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+.campus-eyebrow {
+    color: var(--campus-blue);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.campus-hero h1 {
+    color: var(--campus-navy);
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -1px;
+    margin: 0 0 14px;
+}
+
+.campus-hero p {
+    color: var(--campus-muted);
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* 辅助信息 */
+
+.campus-footer {
+    text-align: center;
+    color: var(--campus-muted);
+    font-size: 12px;
+    line-height: 1.8;
+    padding: 18px 0;
+}
+
+/* 移动端适配 */
+
+@media (max-width: 640px) {
+
+    .campus-hero {
+        padding: 24px 6px;
+    }
+
+    .campus-hero h1 {
+        font-size: 27px;
+    }
+
+    .campus-hero p {
+        font-size: 13px;
+    }
+}

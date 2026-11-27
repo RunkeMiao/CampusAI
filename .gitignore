@@ -1,0 +1,33 @@
+# API密钥与敏感配置
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python虚拟环境
+.venv/
+venv/
+env/
+
+# Python缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# PyCharm配置
+.idea/
+
+# 校园原始资料与解析数据
+data/documents/
+data/index/
+
+# 原始实验数据
+data/evaluation/
+
+# 日志及临时文件
+*.log
+*.tmp
+
+# 操作系统文件
+.DS_Store
+Thumbs.db

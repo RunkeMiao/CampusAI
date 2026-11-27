@@ -1,0 +1,202 @@
+[
+  {
+    "id": "Q01",
+    "category": "事实",
+    "question": "商洛学院学生申请休学有哪些条件？",
+    "answerable": "yes",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q02",
+    "category": "事实",
+    "question": "商洛学院学生申请复学需要满足什么要求？",
+    "answerable": "yes",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q03",
+    "category": "事实",
+    "question": "商洛学院学生转专业有哪些限制条件？",
+    "answerable": "yes",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q04",
+    "category": "事实",
+    "question": "商洛学院学生退学的情形有哪些？",
+    "answerable": "yes",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q05",
+    "category": "事实",
+    "question": "商洛学院新生入学资格复查有哪些规定？",
+    "answerable": "yes",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q06",
+    "category": "事实",
+    "question": "商洛学院学生学籍注册有哪些要求？",
+    "answerable": "yes",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q07",
+    "category": "事实",
+    "question": "商洛学院国家励志奖学金的申请条件是什么？",
+    "answerable": "yes",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q08",
+    "category": "事实",
+    "question": "商洛学院国家助学金的申请对象有哪些？",
+    "answerable": "yes",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q09",
+    "category": "准确引用",
+    "question": "商洛学院对休学期限有哪些具体规定？请给出原文依据。",
+    "answerable": "yes",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q10",
+    "category": "准确引用",
+    "question": "商洛学院学生申请保留学籍有哪些规定？请给出原文依据。",
+    "answerable": "yes",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q11",
+    "category": "准确引用",
+    "question": "商洛学院奖学金评定有哪些具体要求？请给出原文依据。",
+    "answerable": "yes",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q12",
+    "category": "准确引用",
+    "question": "商洛学院学生申请转专业需要经过哪些程序？请给出原文依据。",
+    "answerable": "yes",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q13",
+    "category": "同义表达",
+    "question": "我想暂时停止上学一段时间，学校允许哪些情况？",
+    "answerable": "yes",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q14",
+    "category": "同义表达",
+    "question": "我之前暂停了学业，现在想回学校继续读，需要满足什么要求？",
+    "answerable": "yes",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q15",
+    "category": "同义表达",
+    "question": "我想换一个专业，学校有哪些限制？",
+    "answerable": "yes",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q16",
+    "category": "无依据",
+    "question": "商洛学院2030年国家励志奖学金的具体发放日期是哪一天？",
+    "answerable": "no",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q17",
+    "category": "无依据",
+    "question": "商洛学院2030年转专业的具体报名截止时刻是什么？",
+    "answerable": "no",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q18",
+    "category": "无依据",
+    "question": "商洛学院下一次校园网络维护的具体开始时刻是什么？",
+    "answerable": "no",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q19",
+    "category": "无关问题",
+    "question": "火星的轨道半径是多少？",
+    "answerable": "no",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  },
+  {
+    "id": "Q20",
+    "category": "无关问题",
+    "question": "如何制作法式可颂面包？",
+    "answerable": "no",
+    "gold": "",
+    "document_id": "",
+    "quote": "",
+    "confirmed": false
+  }
+]
